@@ -1,4 +1,4 @@
-latest version = "1.1.1"
+latest version = "1.1.3"
 
 
 [ver 1.0.0]
@@ -50,3 +50,14 @@ latest version = "1.1.1"
 [ver 1.1.1]
     - 2026/11/24 
     - Eject insert graphic error modification
+
+[ver 1.1.2]
+    - 2026/11/30 
+    - Version up test
+
+[ver 1.1.3]
+    - 2026/11/30 
+    - USB CDC-ACM / virtual COM port
+    - Plz 되라되라되라 내가 되라고 했다 단단히 경고했다 진짜 되라고 했다 마....
+    
+
