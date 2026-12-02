@@ -1,4 +1,4 @@
-latest version = "1.2.0"
+latest version = "1.2.1"
 
 
 [ver 1.0.0]
@@ -64,4 +64,8 @@ latest version = "1.2.0"
     - 2026/12/02 
     - N-Measurement
     - BOUND & AREA 
+
+[ver 1.2.1]
+    - 2026/12/02 
+    - before applying algorithm
 
