@@ -1,4 +1,4 @@
-latest version = "1.2.1"
+latest version = "1.3.0"
 
 
 [ver 1.0.0]
@@ -68,4 +68,8 @@ latest version = "1.2.1"
 [ver 1.2.1]
     - 2026/12/02 
     - before applying algorithm
+
+[ver 1.3.0]
+    - 2026/12/02 
+    - Algorithm applied
 
