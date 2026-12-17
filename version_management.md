@@ -1,4 +1,4 @@
-latest version = "1.5.0"
+latest version = "1.5.1"
 
 
 [ver 1.0.0]
@@ -76,3 +76,7 @@ latest version = "1.5.0"
 [ver 1.5.0]
     - 2026/12/03 
     - Semi-final before showcase
+
+[ver 1.5.1]
+    - 2026/12/17 
+    - Raw data - for develop
